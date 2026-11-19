@@ -34,7 +34,7 @@ talks:
     event: "BSides Barcelona 2026"
     year: 2026
     desc: "Hunting for Malware C2 that leverages public smart contracts (EtherHiding), a hidden dead drop nobody can seize."
-    url: "https://web.archive.org/web/20261005182321/https://bsides.barcelona/schedule#:~:text=Hunting%20Blockchain%20Dead%2DDrop%20Resolvers%20in%20Enterprise%20Traffic"
+    url: "https://github.com/vinieger/public-resources/tree/main/talks/bsides-barcelona-2026"
   - title: "Broken Trust: OAuth Abuse Evolved From Third-Party Breaches to Agentic Era"
     event: "InfoSec Europe 2026"
     year: 2026
@@ -44,6 +44,18 @@ post_sources: []
   # - label: ""
   #   url: ""
 posts:
+  - title: "Inside PavinLoader's New Chain"
+    date: "November 19, 2026"
+    year: 2026
+    org: "Netskope Threat Labs"
+    desc: "Technical analysis of PavinLoader's November Build: living-off-the-land techniques, signed and encrypted C2 channels, VM scoring system."
+    url: "https://threatlabs.netskope.com/blog/2026/11/inside-pavinloader"
+  - title: "ARTEX Now Ships a PHP2Shell Exploit Skill"
+    date: "November 18, 2026"
+    year: 2026
+    org: "Netskope Threat Labs"
+    desc: "ARTEX successor ships a PHP2Shell skill that turns a PHP file-inclusion finding into remote code execution."
+    url: "https://threatlabs.netskope.com/blog/2026/11/artex_php2shell"
   - title: "$100k in Crypto Drained by the Underground Operation"
     date: "October 1, 2026"
     year: 2026
