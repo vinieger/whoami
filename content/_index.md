@@ -44,6 +44,12 @@ post_sources: []
   # - label: ""
   #   url: ""
 posts:
+  - title: "SyncPress: Multi-Crime Ops on Hacked WordPress Sites"
+    date: "December 22, 2026"
+    year: 2026
+    org: "Netskope Threat Labs"
+    desc: "Compromised WordPress sites run three criminal businesses at once: site-admin phishing, ClickFix delivery, and payment skimming through shared infrastructure."
+    url: "https://threatlabs.netskope.com/blog/2026/12/syncpress-multi-crime-ops"
   - title: "Inside PavinLoader's New Chain"
     date: "November 19, 2026"
     year: 2026
